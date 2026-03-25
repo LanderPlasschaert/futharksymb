@@ -3,9 +3,12 @@
 
 % Undefine \swdefault so no conflict occurs
 \let\swdefault\@undefined
+\let\olddot\dot
 
 \RequirePackage{allrunes}
 
+\let\dot\olddot
+\let\olddot\@undefined
 
 % Handle options
 \newboolean{younger}
